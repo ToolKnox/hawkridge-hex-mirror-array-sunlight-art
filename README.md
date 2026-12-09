@@ -94,6 +94,8 @@ The notebook generates new print files for any picture.
 
 ## Bill of Material and build guide (PDF)
 
+- **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-hex-mirror-array-sunlight-art/bill-of-material.html) - click straight through to each part.
+- More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=hex-mirror-array-sunlight-art)
 - [Bill of Material (PDF)](docs/Hex%20Mirror%20Array%20Sunlight%20Art%20%28Heart%20and%20Marry%20Me%29%20-%20remix%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/Hex%20Mirror%20Array%20Sunlight%20Art%20%28Heart%20and%20Marry%20Me%29%20-%20remix%20-%20Build%20Guide.pdf)
 
